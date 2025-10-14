@@ -23,6 +23,7 @@ dependencies:
     git:
       url: https://github.com/google/flutter-desktop-embedding.git
       path: plugins/window_size
+  splash_master: ^0.0.3
 
 dev_dependencies:
   flutter_test:
@@ -41,9 +42,26 @@ flutter:
   assets:
     - assets/images/
     - assets/fonts/
+    - assets/animations/
   shaders:
     - assets/shaders/orb_shader.frag
     - assets/shaders/ui_glitch.frag
+
+splash_master:
+  # Un color de fondo simple que coincida con el de tu animación.
+  color: "#FFFFFF" 
+  
+  # La ruta a tu IMAGEN de respaldo/logo (.png).
+  # Esta imagen se mostrará por un breve instante.
+  image: 'assets/images/Whisk1.png' # <- ¡AQUÍ VA EL .PNG!
+  android_gravity: 'center'
+  ios_content_mode: 'center'
+
+  # Es importante configurar esto para una buena experiencia en Android 12+.
+  android_12_and_above:
+    color: "#FFFFFF"
+    # Usa la misma imagen de respaldo aquí.
+    image: 'assets/images/Whisk1.png' # <- ¡AQUÍ VA EL .PNG!
 
 icons_launcher:
     image_path: "assets/images/Whisk1.png"
